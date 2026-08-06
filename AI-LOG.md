@@ -48,6 +48,42 @@
 ## Entry 2
 
 **What I asked:**
+>چطور میتونم پروژم رو به گیت اضافه کنم؟
+
+**What it returned:**
+>
+
+**What I changed and why:**
+>## Entry 3
+
+**What I asked:**
+>
+
+**What it returned:**
+>
+
+**What I changed and why:**
+>## Entry 4
+
+**What I asked:**
+>
+
+**What it returned:**
+>
+
+**What I changed and why:**
+>## Entry 5
+
+**What I asked:**
+>
+
+**What it returned:**
+>
+
+**What I changed and why:**
+>## Entry 6
+
+**What I asked:**
 >
 
 **What it returned:**
